@@ -15,3 +15,9 @@ class Lab3TestCases(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+    # If test_double_one had been the only testing function, the tests would have passed the first time.
+    # Would that have meant that the code was correct?
+# No because it was faulty but missed the bug
+    # While waiting to demonstrate completion of the lab, ponder how many tests one might need to sufficiently test this function.
+# You just need to test a number that isn't two because n^2 = n * 2 which means it wasn't a syntax error but a logic error
